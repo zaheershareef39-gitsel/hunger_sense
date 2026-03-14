@@ -1,0 +1,26 @@
+{
+  "short_name": "HungerSense",
+  "name": "HungerSense",
+  "description": "HungerSense - A zero hunger crisis platform providing real-time data on food distribution and hunger hotspots. Help end hunger one sense at a time.",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/placeholder-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/placeholder-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#1a4a2e",
+  "background_color": "#ffffff"
+}

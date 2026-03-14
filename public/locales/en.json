@@ -1,0 +1,163 @@
+{
+  "nav": {
+    "home": "Home",
+    "findFood": "Find Food",
+    "donorConnect": "Donor Connect",
+    "reportCrisis": "Report Crisis",
+    "crisisFeed": "Crisis Feed",
+    "foodWaste": "Food Waste",
+    "dashboard": "Dashboard",
+    "voiceHelp": "Voice Help",
+    "povertySupport": "Poverty Support",
+    "about": "About"
+  },
+  "hero": {
+    "tagline": "🌾 ENDING HUNGER, ONE SENSE AT A TIME",
+    "title": "Join the Fight Against Food Insecurity",
+    "subtitle": "HungerSense connects donors with distribution points in real-time. Together, we can ensure no one goes to bed hungry.",
+    "getHelp": "Get Help",
+    "startDonating": "Start Donating"
+  },
+  "stats": {
+    "distributionPoints": "Distribution Points",
+    "activeDonations": "Active Donations",
+    "peopleFed": "People Fed Today"
+  },
+  "findFood": {
+    "title": "Find Food",
+    "searchPlaceholder": "Enter area or landmark...",
+    "useLocation": "Use My Location",
+    "freeFood": "Free Food",
+    "lowCostFood": "Low Cost Food",
+    "resultsTitle": "Available Distribution Points",
+    "activeCrisis": "Active Food Crisis reported in your area.",
+    "lastUpdated": "Last updated",
+    "call": "Call",
+    "details": "Details",
+    "confirmLocation": "CONFIRM THIS LOCATION",
+    "confirmed": "CONFIRMED"
+  },
+  "donorConnect": {
+    "title": "Don't Waste — Donate Food",
+    "tagline": "DONATE FOOD",
+    "stats": "40% of food is wasted globally while 735 million go hungry.",
+    "iHaveFood": "I HAVE FOOD",
+    "iNeedFood": "I NEED FOOD",
+    "whatDonating": "What are you donating?",
+    "howMany": "How many people does it feed?",
+    "availableUntil": "Available Until",
+    "pickupAddress": "Set Pickup Address",
+    "phone": "Phone Number",
+    "postDonation": "POST MY DONATION",
+    "postRequest": "POST MY REQUEST",
+    "nearYou": "Surplus Food Near You",
+    "claim": "CLAIM THIS FOOD"
+  },
+  "reportCrisis": {
+    "title": "Report Food Crisis",
+    "subtitle": "Your report helps us send help faster.",
+    "whatHappening": "What is happening?",
+    "howSerious": "How serious is it?",
+    "whereAreYou": "Where are you?",
+    "addPhoto": "Add a photo",
+    "contactDetails": "Contact Details",
+    "stayAnonymous": "Stay Anonymous (Hide my details)",
+    "sendReport": "SEND REPORT",
+    "sending": "SENDING...",
+    "success": "Thank you! Help is being notified.",
+    "recentReports": "Recent Community Reports"
+  },
+  "crisisFeed": {
+    "title": "Global Impact Status",
+    "activeSituations": "Total Active Situations",
+    "peopleAffected": "People Affected (Est)",
+    "reported": "Reported",
+    "readMore": "Read More"
+  },
+  "voiceHelp": {
+    "title": "Tap and Speak",
+    "food": "FOOD",
+    "help": "HELP",
+    "waste": "WASTE",
+    "getDirections": "Get Directions",
+    "callNow": "Call Now",
+    "away: ": "away"
+  },
+  "dashboard": {
+    "impactTitle": "HungerSense Impact Dashboard",
+    "lastUpdated": "Last Updated",
+    "mealsConnected": "Meals Connected",
+    "crisesReported": "Crises Reported",
+    "kilogramsSaved": "Kilograms of Food Saved",
+    "peopleHelped": "People Helped",
+    "charts": {
+      "hungerReports": "Hunger Reports over the Last 7 Days",
+      "crisisBreakdown": "Crisis Type Breakdown",
+      "topCities": "Top 5 Cities by Food Donations",
+      "wasteReduced": "Total Food Waste Reduced (Monthly)"
+    },
+    "sdgTracker": "SDG Progress Tracker",
+    "heatmap": {
+      "title": "Hunger Intensity Heatmap",
+      "northIndia": "North India",
+      "southIndia": "South India",
+      "eastAfrica": "East Africa",
+      "westAfrica": "West Africa",
+      "southeastAsia": "Southeast Asia"
+    },
+    "poverty": {
+      "title": "We Are Here To Help You",
+      "subtitle": "Find jobs, government schemes, free health camps, and emergency support near you.",
+      "readAloud": "Read Aloud",
+      "categories": {
+        "food": "Food",
+        "job": "Job",
+        "health": "Health",
+        "money": "Money"
+      },
+      "schemes": {
+        "title": "Free Government Schemes",
+        "apply": "How to Apply",
+        "pmgkay": "PM Garib Kalyan Anna Yojana",
+        "pmgkay_desc": "Free ration for poor families.",
+        "ayushman": "Ayushman Bharat",
+        "ayushman_desc": "Free health insurance up to 5 lakhs.",
+        "mgnrega": "MGNREGA",
+        "mgnrega_desc": "100 days of guaranteed work.",
+        "pmay": "PM Awas Yojana",
+        "pmay_desc": "Financial help for your own house.",
+        "pmjdy": "PM Jan Dhan Yojana",
+        "pmjdy_desc": "Free bank account with insurance.",
+        "nsap": "Pension Support (NSAP)",
+        "nsap_desc": "Monthly money for elderly and widows."
+      },
+      "jobs": {
+        "title": "Find Jobs Near Me",
+        "useLocation": "Use My Location",
+        "applyNow": "Apply Now",
+        "dailyWage": "Daily Wage",
+        "partTime": "Part Time",
+        "fullTime": "Full Time",
+        "wfh": "Work From Home"
+      },
+      "health": {
+        "title": "Free Health Camps",
+        "attend": "I Want to Attend",
+        "free": "Free",
+        "subsidized": "Subsidized"
+      },
+      "emergency": {
+        "title": "Emergency Cash Assistance",
+        "callNow": "Call Now"
+      },
+      "skills": {
+        "title": "Skill Training",
+        "enroll": "Enroll Now",
+        "free": "Free"
+      },
+      "stories": {
+        "title": "Community Stories"
+      }
+    }
+  }
+}
